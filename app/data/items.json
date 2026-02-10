@@ -1,0 +1,954 @@
+[
+  {
+    "category": "Flat Duct",
+    "sku": "#220-1001",
+    "productName": "220x90 Flat Channel Duct - 2M",
+    "packingType": "Upright Woodcrate",
+    "packQty": "60"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#220-1002",
+    "productName": "220x90 Duct Connector",
+    "packingType": "Box",
+    "packQty": "200"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#220-1004",
+    "productName": "220x90 Support Clip / Duct Saddle - Metal",
+    "packingType": "Box",
+    "packQty": "100"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#220-1005",
+    "productName": "220x90 Duct Horizontal 45 degree bend",
+    "packingType": "Box",
+    "packQty": "45"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#220-1006",
+    "productName": "220x90 Duct Horizontal 90 degree bend",
+    "packingType": "Box",
+    "packQty": "30"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#220-1007",
+    "productName": "220x90 Duct Vertical 45 degree bend",
+    "packingType": "Box",
+    "packQty": "72"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#220-1008",
+    "productName": "220x90 Duct Vertical 90 degree bend",
+    "packingType": "Box",
+    "packQty": "50"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#220-1009",
+    "productName": "220x90 Adapter (Rect.To Round) 150mm",
+    "packingType": "Box",
+    "packQty": "36"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#220-1010",
+    "productName": "220x90 Adapter (Rect.To Round) 200mm",
+    "packingType": "Box",
+    "packQty": "24"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#220-1011",
+    "productName": "220x90 Rangehood adaptor 150mm",
+    "packingType": "Box",
+    "packQty": "24"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#220-1012",
+    "productName": "220x90 T-Connector",
+    "packingType": "Box",
+    "packQty": "14"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#220-1013",
+    "productName": "220x90 Adapter Rect. To Oval 150mm",
+    "packingType": "Box",
+    "packQty": "36"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#220-1014",
+    "productName": "220x90 Adapter Rect. To Oval 200mm",
+    "packingType": "Box",
+    "packQty": "30"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#220-1015",
+    "productName": "220x90 Rect. Flow Control Damper",
+    "packingType": "Box",
+    "packQty": "135"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#300-1001",
+    "productName": "300x60 Flat Channel Duct - 2M",
+    "packingType": "Stillage",
+    "packQty": "80"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#300-1002",
+    "productName": "300x60 Duct Connector",
+    "packingType": "Box",
+    "packQty": "130"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#300-1004",
+    "productName": "300x60 Support Clip / Duct Saddle - Metal",
+    "packingType": "Box",
+    "packQty": "100"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#300-1005",
+    "productName": "300x60 Duct Horizontal 45 degree bend",
+    "packingType": "Box",
+    "packQty": "40"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#300-1006",
+    "productName": "300x60 Duct Horizontal 90 degree bend",
+    "packingType": "Box",
+    "packQty": "25"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#300-1007",
+    "productName": "300x60 Duct Vertical 45 degree bend",
+    "packingType": "Box",
+    "packQty": "91"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#300-1008",
+    "productName": "300x60 Duct Vertical 90 degree bend",
+    "packingType": "Box",
+    "packQty": "64"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#300-1009",
+    "productName": "300x60 Adapter (Rect.To Round) 150mm",
+    "packingType": "Box",
+    "packQty": "30"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#300-1010",
+    "productName": "300x60 Adapter (Rect.To Round) 200mm",
+    "packingType": "Box",
+    "packQty": "24"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#300-1011",
+    "productName": "300x60 Rangehood adaptor 150mm",
+    "packingType": "Box",
+    "packQty": "16"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#300-1012",
+    "productName": "300x60 T-Connector",
+    "packingType": "Box",
+    "packQty": "14"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#300-1013",
+    "productName": "300x60 Adapter Rect. To Oval 150mm",
+    "packingType": "Box",
+    "packQty": "36"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#300-1014",
+    "productName": "300x60 Adapter Rect. To Oval 200mm",
+    "packingType": "Box",
+    "packQty": "30"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#300-1015",
+    "productName": "300x60 Rect. Flow Control Damper",
+    "packingType": "",
+    "packQty": "160"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#310-1001",
+    "productName": "310x70 Flat Channel Duct - 2M",
+    "packingType": "Stillage",
+    "packQty": "64"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#310-1002",
+    "productName": "310x70 Duct Connector",
+    "packingType": "Box",
+    "packQty": "86"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#310-1004",
+    "productName": "310x70 Support Clip / Duct Saddle - Metal",
+    "packingType": "Box",
+    "packQty": "100"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#310-1005",
+    "productName": "310x70 Duct Horizontal 45 degree bend",
+    "packingType": "Box",
+    "packQty": "30"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#310-1006",
+    "productName": "310x70 Duct Horizontal 90 degree bend",
+    "packingType": "Box",
+    "packQty": "15"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#310-1007",
+    "productName": "310x70 Duct Vertical 45 degree bend",
+    "packingType": "Box",
+    "packQty": "60"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#310-1009",
+    "productName": "310x70 Adapter (Rect.To Round) 150mm",
+    "packingType": "Box",
+    "packQty": "28"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#310-1010",
+    "productName": "310x70 Adapter (Rect.To Round) 200mm",
+    "packingType": "Box",
+    "packQty": "20"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#310-1011",
+    "productName": "310x70 Rangehood adaptor 150mm",
+    "packingType": "Box",
+    "packQty": "14"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#310-1012",
+    "productName": "310x70 T-Connector",
+    "packingType": "Box",
+    "packQty": "-"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1001",
+    "productName": "350x75 Flat Channel Duct - 2M",
+    "packingType": "Upright Woodcrate",
+    "packQty": "60"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1002",
+    "productName": "350x75 Duct Connector",
+    "packingType": "Box",
+    "packQty": "53"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1004",
+    "productName": "350x75 Support Clip / Duct Saddle - Metal",
+    "packingType": "Box",
+    "packQty": "100"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1005",
+    "productName": "350x75 Duct Horizontal 45 degree bend",
+    "packingType": "Box",
+    "packQty": "24"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1006",
+    "productName": "350x75 Duct Horizontal 90 degree bend",
+    "packingType": "Box",
+    "packQty": "14"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1007",
+    "productName": "350x75 Duct Vertical 45 degree bend",
+    "packingType": "Box",
+    "packQty": "50"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1008",
+    "productName": "350x75 Duct Vertical 90 degree bend",
+    "packingType": "Box",
+    "packQty": "38"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1009",
+    "productName": "350x75 Adapter (Rect.To Round) 150mm",
+    "packingType": "Box",
+    "packQty": "24"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1010",
+    "productName": "350x75 Adapter (Rect.To Round) 200mm",
+    "packingType": "Box",
+    "packQty": "15"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1011",
+    "productName": "350x75 Rangehood adaptor 150mm",
+    "packingType": "Box",
+    "packQty": "13"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1011A",
+    "productName": "350x75 Rangehood adaptor 200mm",
+    "packingType": "Box",
+    "packQty": "13"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1012",
+    "productName": "350x75 T-Connector",
+    "packingType": "Box",
+    "packQty": "8"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1013",
+    "productName": "350x75 Adapter Rect. To Oval 150mm",
+    "packingType": "Box",
+    "packQty": "25"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1014",
+    "productName": "350x75 Adapter Rect. To Oval 200mm",
+    "packingType": "Box",
+    "packQty": "25"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#350-1015",
+    "productName": "350x75 Rect. Flow Control Damper",
+    "packingType": "Box",
+    "packQty": "52"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#500-1001",
+    "productName": "500x75 Flat Channel Duct - with centre piece",
+    "packingType": "Upright Woodcrate",
+    "packQty": "32"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#500-1002",
+    "productName": "500x75 Duct Connector",
+    "packingType": "Box",
+    "packQty": "34"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#500-1004",
+    "productName": "350x75 Support Clip / Duct Saddle - Metal",
+    "packingType": "Box",
+    "packQty": "100"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#500-1005",
+    "productName": "500x75 Duct Horizontal 45 degree bend",
+    "packingType": "Box",
+    "packQty": "12"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#500-1006",
+    "productName": "500x75 Duct Horizontal 90 degree bend",
+    "packingType": "Box",
+    "packQty": "6"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#500-1007",
+    "productName": "500x75 Duct Vertical 45 degree bend",
+    "packingType": "Box",
+    "packQty": "30"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#500-1008",
+    "productName": "500x75 Duct Vertical 90 degree bend",
+    "packingType": "Box",
+    "packQty": "24"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#500-1009",
+    "productName": "500x75 Adapter (Round to Rect) 150mm",
+    "packingType": "Box",
+    "packQty": "8"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#500-1010",
+    "productName": "500x75 Adapter (Round to Rect) 200mm",
+    "packingType": "Box",
+    "packQty": "8"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#500-1011",
+    "productName": "500x75 Rangehood adaptor 150mm",
+    "packingType": "Box",
+    "packQty": "15"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#500-1011A",
+    "productName": "500x75 Rangehood adaptor 200mm",
+    "packingType": "Box",
+    "packQty": "15"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "#500-1012",
+    "productName": "500x75 T-Connector",
+    "packingType": "Box",
+    "packQty": "5"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "RTR-125-150",
+    "productName": "Round to Round Adapter/Reducer 125-150mm",
+    "packingType": "Box",
+    "packQty": "121"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "RTR-150-200",
+    "productName": "Round to Round Adapter/Reducer 150-200mm",
+    "packingType": "Box",
+    "packQty": "60"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "RDC-1001",
+    "productName": "220x90 to 300x60 Adapter/Reducer - New",
+    "packingType": "Box",
+    "packQty": "40"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "RDC-1002",
+    "productName": "300x60 to 350x75 Adapter/Reducer - New",
+    "packingType": "Box",
+    "packQty": "36"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "RDC-1003",
+    "productName": "350x75 to 500x75 Adapter/Reducer - NEW",
+    "packingType": "Box",
+    "packQty": "20"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "30060-Flex",
+    "productName": "300x60 Flexible Connector",
+    "packingType": "Unit",
+    "packQty": "1"
+  },
+  {
+    "category": "Flat Duct",
+    "sku": "35075-Flex",
+    "productName": "350x75 Flexible Connector",
+    "packingType": "Unit",
+    "packQty": "1"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ECIF35-100",
+    "productName": "Airvent EC Motor Inline Fan Variable Speed 100mm 35W",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ECIF50-150",
+    "productName": "Airvent EC Motor Inline Fan Variable Speed 150mm 50W",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ECIF70-150",
+    "productName": "Airvent EC Motor Inline Fan Variable Speed 150mm 70W",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ECIF200-PRO",
+    "productName": "Airvent EC Motor Inline Fan Variable Speed 200mm PRO 70W",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ECIF200-MAX",
+    "productName": "Airvent EC Motor Inline Fan Variable Speed 200mm MAX 180W",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ECIF50-150T",
+    "productName": "Airvent EC Motor Inline Fan Variable Speed 150mm 50W with InBuilt ROT 1-60min",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ECIF70-150T",
+    "productName": "Airvent EC Motor Inline Fan Variable Speed 150mm 70W with InBuilt ROT 1-60min",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ECIF200-PROT",
+    "productName": "Airvent EC Motor Inline Fan Variable Speed 200mm PRO 70W  with InBuilt ROT 1-60min",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ECIF200-MAXT",
+    "productName": "Airvent EC Motor Inline Fan Variable Speed 200mm PRO 180W  with InBuilt ROT 1-60min",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ECIF50-150BMS",
+    "productName": "Airvent EC Motor Inline Fan Variable Speed 150mm 50W with 0-10V",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ECIF70-150BMS",
+    "productName": "Airvent EC Motor Inline Fan Variable Speed 150mm 70W with 0-10V",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ECIF200-BMS",
+    "productName": "Airvent EC Motor Inline Fan Variable Speed 200mm PRO 70W  with 0-10V",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ECIF180-200V",
+    "productName": "Airvent EC Motor Inline Fan Variable Speed 200mm PRO 180W  with 0-10V",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ACHB150",
+    "productName": "Airvent AC Motor Headerbox Fan (290mm Cut Out)",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ECHB-150N",
+    "productName": "Airvent EC Motor Headerbox Fan EC Motor (290mm Cut Out)",
+    "packingType": "Box",
+    "packQty": "4"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "Plate-1001",
+    "productName": "Mounting Plate - For Inline Fan 150mm",
+    "packingType": "Box",
+    "packQty": "100"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "Plate-1002",
+    "productName": "Mounting Plate - For Inline Fan 200mm",
+    "packingType": "Box",
+    "packQty": "100"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "ROT-1001",
+    "productName": "Airvent External ROT (Run-On-Timer) 1-60mins",
+    "packingType": "Box",
+    "packQty": "50"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "4PinP-1001",
+    "productName": "4 Pin 10A Surface Socket",
+    "packingType": "Box",
+    "packQty": "10"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "BDD 150-MH",
+    "productName": "Back Draft Damper Metal - 150mm ",
+    "packingType": "Box",
+    "packQty": "16"
+  },
+  {
+    "category": "Airvent Fan",
+    "sku": "BDD 200-MH",
+    "productName": "Back Draft Damper Metal - 200mm ",
+    "packingType": "Box",
+    "packQty": "12"
+  },
+  {
+    "category": "Grille",
+    "sku": "CDR-150AV",
+    "productName": "Round Diffuser 150mm - in stock (Black/White)",
+    "packingType": "Box",
+    "packQty": "10"
+  },
+  {
+    "category": "Flexible Duct",
+    "sku": "150-102",
+    "productName": "150mm R0.6 Flex Duct 6m",
+    "packingType": "Bag",
+    "packQty": "1"
+  },
+  {
+    "category": "Flexible Duct",
+    "sku": "200-105",
+    "productName": "200mm R0.6 Flex Duct 6m",
+    "packingType": "Bag",
+    "packQty": "1"
+  },
+  {
+    "category": "Flexible Duct",
+    "sku": "150-A",
+    "productName": "150mm Acoustic R0.6 Flex Duct 6m",
+    "packingType": "Bag",
+    "packQty": "1"
+  },
+  {
+    "category": "Flexible Duct",
+    "sku": "200-A",
+    "productName": "200mm Acoustic R0.6 Flex Duct 6m",
+    "packingType": "Bag",
+    "packQty": "1"
+  },
+  {
+    "category": "Flexible Duct",
+    "sku": "150.R1-106",
+    "productName": "150mm R1.0 Flex Duct 6m",
+    "packingType": "Bag",
+    "packQty": "1"
+  },
+  {
+    "category": "Flexible Duct",
+    "sku": "200R1.0-107",
+    "productName": "200mm R1.0 Flex Duct 6m",
+    "packingType": "Bag",
+    "packQty": "1"
+  },
+  {
+    "category": "Flexible Duct",
+    "sku": "250R1.0-108",
+    "productName": "250mm R1.0 Flex Duct 6m",
+    "packingType": "Bag",
+    "packQty": "1"
+  },
+  {
+    "category": "Flexible Duct",
+    "sku": "300R1.0-109",
+    "productName": "300mm R1.0 Flex Duct 6m",
+    "packingType": "Bag",
+    "packQty": "1"
+  },
+  {
+    "category": "Flexible Duct",
+    "sku": "350R1.0-110",
+    "productName": "350mm R1.0 Flex Duct 6m",
+    "packingType": "Bag",
+    "packQty": "1"
+  },
+  {
+    "category": "Flexible Duct",
+    "sku": "400R1.0-111",
+    "productName": "400mm R1.0 Flex Duct 6m",
+    "packingType": "Bag",
+    "packQty": "1"
+  },
+  {
+    "category": "Flexible Duct",
+    "sku": "450R1.0-112",
+    "productName": "450mm R1.0 Flex Duct 6m",
+    "packingType": "Bag",
+    "packQty": "1"
+  },
+  {
+    "category": "Flexible Duct",
+    "sku": "150-4ZERO",
+    "productName": "Nude Core 150mm 4 Zero 6m (Rangehood Flex)",
+    "packingType": "Bag",
+    "packQty": "1"
+  },
+  {
+    "category": "Flexible Duct",
+    "sku": "200-4ZERO",
+    "productName": "Nude Core 200mm 4 Zero 6m (Rangehood Flex)",
+    "packingType": "Bag",
+    "packQty": "1"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "RubMntM10",
+    "productName": "M10 2 Piece Rubber Mounts",
+    "packingType": "Box",
+    "packQty": "100"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "Mount",
+    "productName": "Cable Tie Mounts (Shooter Donuts)",
+    "packingType": "Box",
+    "packQty": "100"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "SILIBLACK",
+    "productName": "Black Silicone",
+    "packingType": "Box",
+    "packQty": "24"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "SILICLEAR",
+    "productName": "Clear Silicone",
+    "packingType": "Box",
+    "packQty": "24"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "SILIGREY",
+    "productName": "Grey Silicone",
+    "packingType": "Box",
+    "packQty": "24"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "Silver Tape 75",
+    "productName": "Silver Tape 75mmx50m",
+    "packingType": "Single",
+    "packQty": "1"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "6,6,6",
+    "productName": "6,6,6 Y Branch",
+    "packingType": "Single",
+    "packQty": "1"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "8,6,6",
+    "productName": "8,6,6 Y Branch",
+    "packingType": "Single",
+    "packQty": "1"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "8,8,6",
+    "productName": "8,8,6 BTO ",
+    "packingType": "Single",
+    "packQty": "1"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "25techscrew",
+    "productName": "5/16 25mm Tech Screw Gal",
+    "packingType": "Box",
+    "packQty": "1000"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "30x30 SLOT ",
+    "productName": "30mmx30mm SLOTTED ANGLE (3m)",
+    "packingType": "Single",
+    "packQty": "1"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "CABLE TIE 300L",
+    "productName": "CABLE TIE 300mm Long (100 per pack)",
+    "packingType": "Bag",
+    "packQty": "100"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "ConScrew58",
+    "productName": "5/16 58mm Concrete Screws",
+    "packingType": "Box",
+    "packQty": "100"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "150-103",
+    "productName": "Grey Duct Tape 48x30",
+    "packingType": "Stick",
+    "packQty": "4"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "150-104",
+    "productName": "Hanging Tape Blue 75mmx100m",
+    "packingType": "Box",
+    "packQty": "10"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "200Egg",
+    "productName": "200x200 Egg Crate with 150 neck",
+    "packingType": "Single",
+    "packQty": "1"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "20mm PVC 4m",
+    "productName": "20mm PVC 4m",
+    "packingType": "Bundle",
+    "packQty": "10"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "20mm PVC 90 Bend",
+    "productName": "20mm PVC 90 Bend",
+    "packingType": "Bag",
+    "packQty": "10"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "20mm PVC Coupling",
+    "productName": "20mm Joiner",
+    "packingType": "Bag",
+    "packQty": "10"
+  },
+  {
+    "category": "Duct Accessories",
+    "sku": "20mm PVC Tee",
+    "productName": "20mm PVC Tee",
+    "packingType": "Bag",
+    "packQty": "10"
+  },
+  {
+    "category": "FR Copper Coil",
+    "sku": "FR2320T13",
+    "productName": "FIRE RATED PAIR COIL 13MM WALL (1/4\"+3/8\") X 20M",
+    "packingType": "Box",
+    "packQty": "1"
+  },
+  {
+    "category": "FR Copper Coil",
+    "sku": "FR2420T13",
+    "productName": "FIRE RATED PAIR COIL 13MM WALL (1/4\"+1/2\") X 20M",
+    "packingType": "Box",
+    "packQty": "1"
+  },
+  {
+    "category": "FR Copper Coil",
+    "sku": "FR2520T13",
+    "productName": "FIRE RATED PAIR COIL 13MM WALL (1/4\"+5/8\") X 20M",
+    "packingType": "Box",
+    "packQty": "1"
+  },
+  {
+    "category": "FR Copper Coil",
+    "sku": "FR3520T13",
+    "productName": "FIRE RATED PAIR COIL 13MM WALL (3/8\"+5/8\") X 20M",
+    "packingType": "Box",
+    "packQty": "1"
+  },
+  {
+    "category": "FR Copper Coil",
+    "sku": "FR3620T13",
+    "productName": "FIRE RATED PAIR COIL 13MM WALL (3/8\"+3/4\") X 20M",
+    "packingType": "Box",
+    "packQty": "1"
+  },
+  {
+    "category": "FR Copper Coil",
+    "sku": "FR2318T19",
+    "productName": "FIRE RATED PAIR COIL 19MM WALL (1/4\"+3/8\") X 18M",
+    "packingType": "Box",
+    "packQty": "1"
+  },
+  {
+    "category": "FR Copper Coil",
+    "sku": "FR2418T19",
+    "productName": "FIRE RATED PAIR COIL 19MM WALL (1/4\"+1/2\") X 18M",
+    "packingType": "Box",
+    "packQty": "1"
+  },
+  {
+    "category": "FR Copper Coil",
+    "sku": "FR2518T19",
+    "productName": "FIRE RATED PAIR COIL 19MM WALL (1/4\"+5/8\") X 18M",
+    "packingType": "Box",
+    "packQty": "1"
+  },
+  {
+    "category": "FR Copper Coil",
+    "sku": "FR3518T19",
+    "productName": "FIRE RATED PAIR COIL 19MM WALL (3/8\"+5/8\") X 18M",
+    "packingType": "Box",
+    "packQty": "1"
+  }
+]
